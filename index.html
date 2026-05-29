@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>山野领队 | 户外徒步带队实战手册</title>
+    <meta
+      name="description"
+      content="面向企业团建、社群徒步和轻户外活动的徒步领队网站，覆盖行前准备、车上介绍、热身、路线引导、风险处置、返程复盘和优质视频资源。"
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath fill='%23315a40' d='M32 6 60 58H4z'/%3E%3Cpath fill='%23f0b85a' d='M32 17 44 43H20z'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">△</span>
+        <span>山野领队</span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="#workflow">带队流程</a>
+        <a href="#safety">安全系统</a>
+        <a href="#videos">视频资源</a>
+        <a href="#tools">路线工具</a>
+        <a href="#checklist">检查清单</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="打开菜单" aria-expanded="false">☰</button>
+    </header>
+
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <a href="#workflow">带队流程</a>
+      <a href="#safety">安全系统</a>
+      <a href="#videos">视频资源</a>
+      <a href="#tools">路线工具</a>
+      <a href="#checklist">检查清单</a>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Outdoor Hiking Leadership</p>
+          <h1>把一次徒步，带成安全、有序、有记忆点的团队体验。</h1>
+          <p class="hero-copy">
+            以户外徒步领队手册为底稿，整合国内安全指引、国外团队徒步经验、无痕山林原则和视频学习资源，帮助领队从上车到返程复盘都有章可循。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#workflow">查看现场流程</a>
+            <a class="button secondary" href="#videos">打开视频库</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="今日领队核心数据">
+          <span>今日带队核心</span>
+          <strong>主领队 + 尾队 + 控制点</strong>
+          <p>每个岔路口等齐，每段路况先讲清，每次休息确认人数。</p>
+        </aside>
+      </section>
+
+      <section class="section intro-band" aria-labelledby="intro-title">
+        <div class="section-kicker">Position</div>
+        <div class="intro-grid">
+          <div>
+            <h2 id="intro-title">领队不是走在最前面的人</h2>
+            <p>
+              领队是现场安全负责人、节奏控制者、信息传递者和团队体验维护者。网站把手册拆成可浏览、可执行、可复盘的模块，适合活动前培训，也适合当天打开快速核对。
+            </p>
+          </div>
+          <div class="principles" aria-label="领队原则">
+            <span>安全第一</span>
+            <span>计划先行</span>
+            <span>队伍不断联</span>
+            <span>风险早处置</span>
+            <span>结束有复盘</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="workflow" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <p class="section-kicker">Field Flow</p>
+          <h2 id="workflow-title">四段式现场带队流程</h2>
+          <p>每个环节都给出目标、领队动作和可直接使用的话术。</p>
+        </div>
+
+        <div class="flow-timeline">
+          <article class="flow-card">
+            <span class="flow-index">01</span>
+            <h3>车上环节</h3>
+            <p>建立信任，讲清行程、难度、工作人员和安全边界。</p>
+            <ul>
+              <li>自我介绍和工作人员介绍</li>
+              <li>说明距离、爬升、预计用时、厕所和补给</li>
+              <li>强调不超过主领队、不落在尾队后</li>
+              <li>确认身体不适、装备不足和拍照隐私</li>
+            </ul>
+            <button class="copy-script" data-script="bus">复制车上话术</button>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-index">02</span>
+            <h3>下车环节</h3>
+            <p>先收拢队伍，再点名、检查装备、动态热身。</p>
+            <ul>
+              <li>集合点避开车道和入口通道</li>
+              <li>检查鞋带、水、手机电量、登山杖</li>
+              <li>8 分钟动态热身，避免一上来做深度静态拉伸</li>
+              <li>热身后再次点名再出发</li>
+            </ul>
+            <button class="copy-script" data-script="warmup">复制热身话术</button>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-index">03</span>
+            <h3>徒步过程中</h3>
+            <p>用控制点管理路线，用主尾队管理队伍，用观察判断风险。</p>
+            <ul>
+              <li>起步 15 分钟放慢，让队伍进入状态</li>
+              <li>岔路口、路况变化点、休息点必须等齐</li>
+              <li>每 40-60 分钟短休，炎热或新手多时缩短间隔</li>
+              <li>发现天气、伤病、断联、天黑风险时果断撤退</li>
+            </ul>
+            <button class="copy-script" data-script="trail">复制途中提醒</button>
+          </article>
+
+          <article class="flow-card">
+            <span class="flow-index">04</span>
+            <h3>返程总结</h3>
+            <p>把一次活动转化为团队记忆、客户价值和下次优化依据。</p>
+            <ul>
+              <li>确认全员安全返回</li>
+              <li>回顾距离、爬升、用时和团队表现</li>
+              <li>提醒补水、恢复、膝踝观察</li>
+              <li>收集路线、节奏、餐饮、车辆和服务反馈</li>
+            </ul>
+            <button class="copy-script" data-script="summary">复制总结话术</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="safety" aria-labelledby="safety-title">
+        <div class="section-heading compact">
+          <p class="section-kicker">Safety System</p>
+          <h2 id="safety-title">比路线更重要的是决策系统</h2>
+          <p>真正成熟的带队，是在活动开始前就知道哪些情况必须改线、缩短或终止。</p>
+        </div>
+
+        <div class="risk-board">
+          <article>
+            <span class="risk-tag red">No-Go</span>
+            <h3>必须取消或停止</h3>
+            <p>雷暴、暴雨、强风、地质灾害预警、森林火险管控、路线封闭、核心工作人员缺失。</p>
+          </article>
+          <article>
+            <span class="risk-tag amber">Change</span>
+            <h3>改线或缩短</h3>
+            <p>路面湿滑、队伍体能低于预期、预计天黑前无法完成、多人出现疲劳或轻微不适。</p>
+          </article>
+          <article>
+            <span class="risk-tag green">Continue</span>
+            <h3>继续但加强观察</h3>
+            <p>天气稳定、队伍完整、主尾队通信正常、关键控制点都能按计划到达。</p>
+          </article>
+        </div>
+
+        <div class="emergency-strip">
+          <h3>突发事件六步法</h3>
+          <ol>
+            <li><strong>停</strong><span>停止移动，带到安全区域</span></li>
+            <li><strong>看</strong><span>判断伤情、天气、地形、人数</span></li>
+            <li><strong>分</strong><span>主领队处理现场，尾队照看其他人</span></li>
+            <li><strong>联</strong><span>联系景区、救援、司机、客户对接人</span></li>
+            <li><strong>记</strong><span>记录时间、地点、人员和处置过程</span></li>
+            <li><strong>撤</strong><span>必要时改线、下撤或等待救援</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section terrain-section" aria-labelledby="terrain-title">
+        <div class="section-heading">
+          <p class="section-kicker">Trail Skills</p>
+          <h2 id="terrain-title">常见路况带队提示</h2>
+        </div>
+        <div class="terrain-grid">
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80"
+              alt="山谷徒步路线"
+            />
+            <h3>连续上坡</h3>
+            <p>短步频、慢节奏、少停大喘气。提醒队员保持能说短句的强度，不追前队。</p>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=900&q=80"
+              alt="徒步者在山路行走"
+            />
+            <h3>碎石和下坡</h3>
+            <p>脚踩实再换重心，膝盖微屈，不跑跳、不抄近路。队伍拉开距离，避免相互碰撞。</p>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80"
+              alt="高山与云层"
+            />
+            <h3>风雨和低温</h3>
+            <p>及时加衣、穿雨具、减少长时间停留。有人发冷、沉默、动作变慢时优先处理失温风险。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section video-section" id="videos" aria-labelledby="videos-title">
+        <div class="section-heading">
+          <p class="section-kicker">Video Library</p>
+          <h2 id="videos-title">国内外优质视频与学习资源</h2>
+          <p>按安全、技能、路线、环保、装备筛选。链接会跳转到原平台，便于持续更新学习。</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="视频分类筛选">
+          <button class="filter-button active" data-filter="all">全部</button>
+          <button class="filter-button" data-filter="safety">安全</button>
+          <button class="filter-button" data-filter="skills">技能</button>
+          <button class="filter-button" data-filter="route">路线</button>
+          <button class="filter-button" data-filter="lnt">环保</button>
+          <button class="filter-button" data-filter="gear">装备</button>
+        </div>
+
+        <div class="resource-grid">
+          <article class="resource-card" data-category="safety skills">
+            <span class="resource-source">国家体育总局</span>
+            <h3>山地户外运动科学健身指导系列短视频</h3>
+            <p>官方发布的户外运动、户外安全和科学健身短视频，适合领队培训引用。</p>
+            <a href="https://www.sport.gov.cn/n20001280/n20001265/n20067533/c25878714/content.html" target="_blank" rel="noreferrer">打开资源</a>
+          </article>
+
+          <article class="resource-card" data-category="safety">
+            <span class="resource-source">央视</span>
+            <h3>中国登山协会发布徒步活动安全提示</h3>
+            <p>适合放在行前群里，让新手快速建立风险意识和安全边界。</p>
+            <a href="https://m.app.cctv.com/video/detail/e8a3cf341c254556a6da0ed735008109/index.shtml" target="_blank" rel="noreferrer">打开视频</a>
+          </article>
+
+          <article class="resource-card" data-category="route lnt skills">
+            <span class="resource-source">Bilibili</span>
+            <h3>《徒步101》</h3>
+            <p>国内徒步路线纪录片，包含路线探索、户外技能、无痕山野和安全户外内容。</p>
+            <a href="https://www.bilibili.com/bangumi/play/ep747506" target="_blank" rel="noreferrer">打开节目</a>
+          </article>
+
+          <article class="resource-card" data-category="safety">
+            <span class="resource-source">Bilibili</span>
+            <h3>新手必看徒步安全指南</h3>
+            <p>面向新手的安全意识内容，适合活动前分享给第一次徒步的参与者。</p>
+            <a href="https://www.bilibili.com/video/BV1fM4m1m7bk/" target="_blank" rel="noreferrer">打开视频</a>
+          </article>
+
+          <article class="resource-card" data-category="route gear skills">
+            <span class="resource-source">Bilibili</span>
+            <h3>路线选择、路线评估和装备入门</h3>
+            <p>用于补充领队的行前计划能力，也适合给队员做基础装备教育。</p>
+            <a href="https://www.bilibili.com/video/BV1N9RGYoER6/" target="_blank" rel="noreferrer">打开视频</a>
+          </article>
+
+          <article class="resource-card" data-category="lnt safety">
+            <span class="resource-source">Leave No Trace</span>
+            <h3>无痕山林官方学习资源</h3>
+            <p>学习团队徒步中的垃圾带走、既有步道、尊重他人和低影响行为。</p>
+            <a href="https://lnt.org/why/7-principles/" target="_blank" rel="noreferrer">打开官网</a>
+          </article>
+
+          <article class="resource-card" data-category="skills safety">
+            <span class="resource-source">NOLS</span>
+            <h3>NOLS 户外教育与领导力</h3>
+            <p>关注路线计划、风险管理、团队沟通、复盘和户外教育方法。</p>
+            <a href="https://www.nols.edu/" target="_blank" rel="noreferrer">打开官网</a>
+          </article>
+
+          <article class="resource-card" data-category="gear skills safety">
+            <span class="resource-source">REI</span>
+            <h3>REI Hiking Expert Advice</h3>
+            <p>覆盖徒步装备、鞋服、补水、伤病预防、天气应对等实用主题。</p>
+            <a href="https://www.rei.com/learn/c/hiking" target="_blank" rel="noreferrer">打开专栏</a>
+          </article>
+
+          <article class="resource-card" data-category="route skills">
+            <span class="resource-source">YouTube</span>
+            <h3>Hiking skills on YouTube</h3>
+            <p>适合搜索 REI、NOLS、Leave No Trace、HikingGuy 等英文技能视频。</p>
+            <a href="https://www.youtube.com/results?search_query=hiking+safety+route+planning+leave+no+trace" target="_blank" rel="noreferrer">打开搜索</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="tools" aria-labelledby="tools-title">
+        <div class="section-heading">
+          <p class="section-kicker">Route Desk</p>
+          <h2 id="tools-title">路线规划和资料工具</h2>
+          <p>工具不能替代领队判断，但能帮助行前评估距离、爬升、轨迹、撤退点和补给点。</p>
+        </div>
+        <div class="tool-grid">
+          <a class="tool-card" href="https://www.foooooot.com/" target="_blank" rel="noreferrer">
+            <span>国内轨迹</span>
+            <strong>六只脚</strong>
+            <p>查询和记录国内户外轨迹，适合做路线初筛和历史轨迹参考。</p>
+          </a>
+          <a class="tool-card" href="https://www.2bulu.com/" target="_blank" rel="noreferrer">
+            <span>国内轨迹</span>
+            <strong>两步路</strong>
+            <p>常用于户外轨迹、活动和路线记录，行前可交叉核对路线。</p>
+          </a>
+          <a class="tool-card" href="https://www.alltrails.com/" target="_blank" rel="noreferrer">
+            <span>国际路线</span>
+            <strong>AllTrails</strong>
+            <p>查找海外徒步路线、距离、评价和地图信息。</p>
+          </a>
+          <a class="tool-card" href="https://www.komoot.com/" target="_blank" rel="noreferrer">
+            <span>路线规划</span>
+            <strong>Komoot</strong>
+            <p>用于徒步、骑行和跑步路线规划，支持地形和路径偏好。</p>
+          </a>
+          <a class="tool-card" href="https://www.outdooractive.cn/zh/routeplanner.html" target="_blank" rel="noreferrer">
+            <span>路线规划</span>
+            <strong>Outdooractive</strong>
+            <p>支持徒步、骑行、登山等户外活动路线规划。</p>
+          </a>
+          <a class="tool-card" href="https://www.windy.com/" target="_blank" rel="noreferrer">
+            <span>天气判断</span>
+            <strong>Windy</strong>
+            <p>查看风、雨、云、雷暴等天气图层，辅助 Go/No-Go 判断。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="section checklist-section" id="checklist" aria-labelledby="checklist-title">
+        <div class="section-heading">
+          <p class="section-kicker">Checklist</p>
+          <h2 id="checklist-title">一页版领队检查清单</h2>
+          <p>勾选后会在本页显示进度，适合活动当天打开核对。</p>
+        </div>
+
+        <div class="progress-shell" aria-live="polite">
+          <div>
+            <span id="progressText">0 / 22 已完成</span>
+            <p>完成度越高，不代表零风险，只代表关键准备更充分。</p>
+          </div>
+          <div class="progress-bar"><span id="progressBar"></span></div>
+        </div>
+
+        <div class="checklist-grid">
+          <fieldset>
+            <legend>出发前</legend>
+            <label><input type="checkbox" /> 路线踏勘或确认可靠轨迹</label>
+            <label><input type="checkbox" /> 天气、预警、开放状态确认</label>
+            <label><input type="checkbox" /> 参与者名单和紧急联系人收集</label>
+            <label><input type="checkbox" /> 主领队、尾队、中队、后勤分工明确</label>
+            <label><input type="checkbox" /> 急救包、对讲机、离线地图、充电宝准备</label>
+            <label><input type="checkbox" /> 司机、车辆、停车点、返程点确认</label>
+          </fieldset>
+          <fieldset>
+            <legend>车上</legend>
+            <label><input type="checkbox" /> 自我介绍和工作人员介绍</label>
+            <label><input type="checkbox" /> 行程、难度、关键节点说明</label>
+            <label><input type="checkbox" /> 安全规则说明</label>
+            <label><input type="checkbox" /> 确认身体不适和装备不足</label>
+            <label><input type="checkbox" /> 确认拍照隐私和紧急联系方式</label>
+          </fieldset>
+          <fieldset>
+            <legend>下车</legend>
+            <label><input type="checkbox" /> 指定安全集合点</label>
+            <label><input type="checkbox" /> 点名</label>
+            <label><input type="checkbox" /> 上厕所、补水、整理装备</label>
+            <label><input type="checkbox" /> 动态热身 8 分钟</label>
+            <label><input type="checkbox" /> 再次说明主领队、尾队和岔路口规则</label>
+          </fieldset>
+          <fieldset>
+            <legend>徒步和结束</legend>
+            <label><input type="checkbox" /> 起步慢，岔路口等齐</label>
+            <label><input type="checkbox" /> 定期点名或主尾队确认</label>
+            <label><input type="checkbox" /> 观察天气、路况和队员状态</label>
+            <label><input type="checkbox" /> 不进入未开放区域，垃圾全部带走</label>
+            <label><input type="checkbox" /> 终点点名，确认全员上车或安全离开</label>
+            <label><input type="checkbox" /> 返程总结并记录优化点</label>
+          </fieldset>
+        </div>
+      </section>
+
+      <section class="section notes-section" aria-labelledby="notes-title">
+        <div>
+          <p class="section-kicker">Extra Notes</p>
+          <h2 id="notes-title">还可以继续补强的内容</h2>
+        </div>
+        <div class="notes-grid">
+          <article>
+            <h3>队伍分级</h3>
+            <p>把活动分为休闲、入门、进阶、挑战四级，每级明确距离、爬升、最低装备和拒绝参与条件。</p>
+          </article>
+          <article>
+            <h3>健康声明</h3>
+            <p>增加私密填写入口，收集过敏、哮喘、低血糖、膝踝伤、近期手术等影响安全的信息。</p>
+          </article>
+          <article>
+            <h3>照片规则</h3>
+            <p>提前确认不愿入镜人员，危险区域不摆拍，企业宣传使用照片前遵守客户内部规则。</p>
+          </article>
+          <article>
+            <h3>环保任务</h3>
+            <p>给每队配一个垃圾袋，把“无痕山林”变成可见行动，也能强化团队协作记忆。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>山野领队</strong>
+        <p>基于《户外徒步领队带队流程手册》整理。适合企业团建、社群徒步、轻户外一日活动。</p>
+      </div>
+      <a href="../户外徒步领队带队流程手册.md">查看原始手册</a>
+    </footer>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
