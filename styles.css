@@ -178,7 +178,7 @@ input {
   position: relative;
   z-index: 1;
   align-self: center;
-  width: min(820px, 100%);
+  width: min(780px, 100%);
 }
 
 .eyebrow,
@@ -192,20 +192,20 @@ input {
 }
 
 .hero h1 {
-  max-width: 860px;
+  max-width: 780px;
   margin: 0;
   font-family: Georgia, "Times New Roman", "Songti SC", serif;
-  font-size: clamp(42px, 7vw, 88px);
-  line-height: 0.96;
+  font-size: clamp(36px, 4.9vw, 72px);
+  line-height: 1.12;
   letter-spacing: 0;
 }
 
 .hero-copy {
-  max-width: 640px;
-  margin: 28px 0 0;
+  max-width: 600px;
+  margin: 24px 0 0;
   color: rgba(255, 255, 255, 0.84);
-  font-size: clamp(16px, 2vw, 20px);
-  line-height: 1.8;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.72;
 }
 
 .hero-actions {
@@ -849,7 +849,8 @@ input[type="checkbox"] {
   }
 
   .hero h1 {
-    font-size: clamp(38px, 14vw, 54px);
+    font-size: clamp(32px, 10.5vw, 44px);
+    line-height: 1.14;
   }
 
   .section {
